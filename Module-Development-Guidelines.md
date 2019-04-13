@@ -3,7 +3,7 @@ Because bots are used by many different people and organizations, it is importan
 
 # Guidelines
 ## General Approach
-We recommend an agile approach to development. This means that new functionality is released with a minimum feature set (ie. MVP) and then features are added as dictated by user feedback and testing. This specifically counters the idea that new commands or modules should be released with a full set of features that "might possibly be useful". Features with an obvious need or utility should be included. Otherwise, features should be included once there is a demonstrated and significant need for them.
+We recommend an agile approach to development. This means that new functionality is released with a minimum feature set (ie. MVP) and then features are added as dictated by user feedback and testing. This specifically counters the idea that new commands or modules should be released with a full set of features that "might possibly be useful". Features with an obvious need or utility should be included. Otherwise, features should be included once there is a demonstrated and significant need for them. This applies especially to settings.
 
 ## Default Command Aliases
 **In general, default command aliases should not be specified by module developers**. Good command aliases are hard to choose and what is obvious to one person may not be obvious to another. However, there are certain circumstances when it is appropriate:
