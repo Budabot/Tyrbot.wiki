@@ -2,6 +2,9 @@
 Because bots are used by many different people and organizations, it is important that the interface is consistent, straightforward, and pleasing. Modules that are included with Tyrbot will follow these guidelines. Third-party modules are also encouraged to follow these guidelines to provide a more pleasant experience for users.
 
 # Guidelines
+## General Approach
+We recommend an agile approach to development. This means that new functionality is released with a minimum feature set (ie. MVP) and then added to as dictated by user feedback and testing. This is specifically counters the idea that new commands or modules should be released with a full set of features that "might possibly be useful". Features with an obvious need or utility should be included. Otherwise, features should be included once there is a demonstrated and significant need for them.
+
 ## Default Command Aliases
 **In general, default command aliases should not be specified by module developers**. Good command aliases are hard to choose and what is obvious to one person may not be obvious to another. However, there are certain circumstances when it is appropriate:
 
@@ -24,8 +27,7 @@ Using semantic markup allows bot owners to choose a color theme and have that co
 ## Settings
 Settings are used to control different aspects of how the bot works. Setting names should be all lowercase and should use underscores (`_`) to separate words (snake_case). Settings should provide a sensible default value. Settings should also include a list of common options to choose from when applicable. In general, settings should be used when the feature that is being controlled is of some significance, and where we anticipate a good distribution across the setting options. In situations where the feature is insignificant (ex: small formatting differences), or where a large majority of users will all select the same setting value, settings should be avoided and the most common or most appropriate value should be used. Budabot, in some ways, had a goal of being extremely configurable. However, this made it complex to manage. Tyrbot, in contrast, has a goal of being simpler to manage. So in general, Tyrbot will have less configuration options than Budabot.
 
-## Commands
-## Access Level
+## Default Command Access Levels
 When registering a command, it is important that an appropriate default access level is chosen.
 
 * For commands that expose publicly-available data (ex: `!items`, `!trickle`, `!history`), then "all" is the appropriate access level.
@@ -35,7 +37,7 @@ When registering a command, it is important that an appropriate default access l
 * For commands that modify how the bot works (ex: `!config`), "admin" access level should be used.
 * For commands that could have implications for the underlying hardware that the bot is running on or other processes running on the system (ex: `!sql`), or expose passwords or access tokens to external systems, the "superadmin" access level should be used.
 
-### Optional Command Params
+## Optional Command Params
 When to use an optional command params:
 
 * when the param is used to filter output (ex: `!items combined` vs. `!items 225 combined`)
