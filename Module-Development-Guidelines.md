@@ -23,3 +23,13 @@ Using semantic markup allows bot owners to choose a color theme and have that co
 
 ## Settings
 Settings are used to control different aspects of how the bot works. Setting names should be all lowercase and should use underscores (`_`) to separate words (snake_case). Settings should provide a sensible default value. Settings should also include a list of common options to choose from when applicable. In general, settings should be used when the feature that is being controlled is of some significance, and where we anticipate a good distribution across the setting options. In situations where the feature is insignificant (ex: small formatting differences), or where a large majority of users will all select the same setting value, settings should be avoided and the most common or most appropriate value should be used. Budabot, in some ways, had a goal of being extremely configurable. However, this made it complex to manage. Tyrbot, in contrast, has a goal of being simpler to manage. So in general, Tyrbot will have less configuration options than Budabot.
+
+## Commands
+### Optional Command Params
+When to use an optional command params:
+
+* when the param is used to filter output (ex: `!items combined` vs. `!items 225 combined`)
+* when the param is implicit (ex: `!topic set Welcome to my bot` vs. `!topic Welcome to my bot`)
+* when the param has a common default value (ex: `!history Tyrence` vs `!history Tyrence 5`)
+
+In general, optional command params should be used when the param does not change the underlying logic of the command. If the command logic is completely different based on the param, then a separate command form should be used.
