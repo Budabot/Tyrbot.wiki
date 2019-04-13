@@ -28,7 +28,7 @@ Settings are used to control different aspects of how the bot works. Setting nam
 ## Access Level
 When registering a command, it is important that an appropriate default access level is chosen.
 
-* For commands that do not expose any char data (ex: `!items`, `!trickle`), or for commands that expose char data that is public (ex: `!history`), then "all" is the appropriate access level.
+* For commands that expose publicly-available data (ex: `!items`, `!trickle`, `!history`), then "all" is the appropriate access level.
 * For commands that expose non-public char data (ex: `!alts <char>`) then "member" access level is typically appropriate.
 * For commands that expose non-public org data (ex: `!orgactivity`, `!cloak`), then "org_member" access should be used.
 * For commands that manage characters on the bot (ex: `!ban <char>`, `!kick <char>`), or day-to-day functions (ex: `!news add <new news item>`), "moderator" access level is appropriate.
