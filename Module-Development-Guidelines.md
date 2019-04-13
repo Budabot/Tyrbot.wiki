@@ -45,3 +45,9 @@ When to use an optional command params:
 * when the param has a common default value (ex: `!history Tyrence` vs `!history Tyrence 5`)
 
 In general, optional command params should be used when the param does not change the underlying logic of the command. If the command logic is completely different based on the param, then a separate command form should be used.
+
+## Command Forms
+TODO
+
+## Subcommands
+TODO
