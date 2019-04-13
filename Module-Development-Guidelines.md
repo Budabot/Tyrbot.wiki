@@ -25,6 +25,16 @@ Using semantic markup allows bot owners to choose a color theme and have that co
 Settings are used to control different aspects of how the bot works. Setting names should be all lowercase and should use underscores (`_`) to separate words (snake_case). Settings should provide a sensible default value. Settings should also include a list of common options to choose from when applicable. In general, settings should be used when the feature that is being controlled is of some significance, and where we anticipate a good distribution across the setting options. In situations where the feature is insignificant (ex: small formatting differences), or where a large majority of users will all select the same setting value, settings should be avoided and the most common or most appropriate value should be used. Budabot, in some ways, had a goal of being extremely configurable. However, this made it complex to manage. Tyrbot, in contrast, has a goal of being simpler to manage. So in general, Tyrbot will have less configuration options than Budabot.
 
 ## Commands
+## Access Level
+When registering a command, it is important that an appropriate default access level is chosen.
+
+* For commands that do not expose any char data (ex: `!items`, `!trickle`), or for commands that expose char data that is public (ex: `!history`), then "all" is the appropriate access level.
+* For commands that expose non-public char data (ex: `!alts <char>`) then "member" access level is typically appropriate.
+* For commands that expose non-public org data (ex: `!orgactivity`, `!cloak`), then "org_member" access should be used.
+* For commands that manage characters on the bot (ex: `!ban <char>`, `!kick <char>`), or day-to-day functions (ex: `!news add <new news item>`), "moderator" access level is appropriate.
+* For commands that modify how the bot works (ex: `!config`), "admin" access level should be used.
+* For commands that could have implications for the underlying hardware that the bot is running on or other processes running on the system (ex: `!sql`), or expose passwords or access tokens to external systems, the "superadmin" access level should be used.
+
 ### Optional Command Params
 When to use an optional command params:
 
