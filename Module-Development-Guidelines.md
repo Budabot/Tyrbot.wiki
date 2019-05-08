@@ -37,6 +37,11 @@ When registering a command, it is important that an appropriate default access l
 * For commands that modify how the bot works (ex: `!config`), "admin" access level should be used.
 * For commands that could have implications for the underlying hardware that the bot is running on or other processes running on the system (ex: `!sql`), or expose passwords or access tokens to external systems, the "superadmin" access level should be used.
 
+## Naming a command
+1. Command names should follow precedence from previous bots, where possible
+1. Command names should be descriptive and avoid any abbreviation that is not ubiquitous (bad example: **!sm**)
+1. Command names should be specific enough to describe its function (bad example: **!add**)
+
 ## Optional Command Params
 When to use an optional command params:
 
@@ -46,8 +51,18 @@ When to use an optional command params:
 
 In general, optional command params should be used when the param does not change the underlying logic of the command. If the command logic is completely different based on the param, then a separate command form should be used.
 
-## Command Forms
-TODO
+## Command Forms and Handlers
+A command form is simply a regex that describes the parameters that may be passed to a command. Command forms are typically described using the @command annotation with the `params` key. Commands may have multiple command forms by specifying multiple command handler methods.
+
+* Command forms are tried in the order they appear in the controller, so more restrictive command forms should be declared first.
+* Command forms should not be ambiguous to each other so that the order does not matter, but this is not always possible and should be considered on a case-by-case basis (named parameters can sometimes help here).
+* Generally speaking, command forms for a command should not be split across multiple controllers.
+
+Multiple command forms should be used when a command needs to be able to accept different parameters or perform different logic in different situations. This is in contrast to optional parameters which should not affect the underlying operation in a material way.
+
+TODO add example
 
 ## Subcommands
-TODO
+Subcommands allow one or more command forms to be configured separately from the main command, with respect to the enabled status and access level. Using a subcommand requires a separate command form and command handler.
+
+TODO add example
