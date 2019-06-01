@@ -13,7 +13,7 @@ We recommend an agile approach to development. This means that new functionality
 * when slight variations of the command are common (ex: !timer and !timers)
 * when an alias is so common that it is expected (ex: !o)
 
-When writing the help file or when making reference to the command on the forums, the original command name, and not the command alias, should be used.
+When making reference to the command on the forums, the original command name, and not the command alias, should be used.
 
 ## Colors
 **In general, specific colors should not be specified in bot output**. Instead, we provide some simple tags that let you mark up your output semantically. They are:
