@@ -14,14 +14,12 @@ file: docker-compose.yaml
 services:
 	bot1:
 		build: ./bot1/.
-		network_mode: bridge
 		volumes:
 			- /home/<your_username>/bots/bot1:/app
 		restart: unless-stopped
 
 	bot2:
 		build: ./bot2/.
-		network_mode: bridge
 		volumes:
 			- /home/<your_username>/bots/bot2:/app
 		restart: unless-stopped
