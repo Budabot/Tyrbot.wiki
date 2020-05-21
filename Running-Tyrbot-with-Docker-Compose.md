@@ -49,7 +49,7 @@ Example: Unzip to c:\games\bots\Alphabot\ and not c:\games\Alphabot\Tyrbot-maste
 Example: C:\games\bots\docker-compose.yaml
 The format of the .yaml file is specific. If you create it by cutting and pasting from this wiki, you may need to replace tabs with spaces. The indentation of lines matters. You may need to change the version number (on line 1) to match your specific installation. The example below uses two spaces for each indentation level.
 
-version: '3.7'
+> version: '3.7'
 services:
   Alphabot:
     build: .\Alphabot\.
@@ -62,7 +62,7 @@ services:
     volumes:
       - c:\games\bots\Betabot:/app
     restart: unless-stopped
-
+> 
 6. Build the bot using a cmd window in your bots' home folder using the following command:
 docker-compose up -d
 Example: 
