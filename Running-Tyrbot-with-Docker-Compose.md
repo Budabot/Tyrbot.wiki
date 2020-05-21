@@ -45,7 +45,7 @@ Example: C:\games\bots with subfolders C:\games\bots\Alphabot, C:\games\bots\Bet
 4. Unzip a copy of Tyrbot into one of your subfolders. Note that the bot's distribution zip file contains a Tyrbot-master folder and then a subfolder with Tyrbot files and other subfolders. Navigate into the distribution subfolder (i.e. into Tyrbot-master) and copy all files and folders into your own Tyrbot subfolder (created in step 3).
 Example: Unzip to c:\games\bots\Alphabot\ and not c:\games\Alphabot\Tyrbot-master\
 
-5. Create a docker-compose.yaml file in your home bots folder. You can use notepad or similar text/code editor.
+5. Create a docker-compose.yaml file in your bots' home folder. You can use notepad or similar text/code editor.
 Example: C:\games\bots\docker-compose.yaml
 The format of the .yaml file is specific. If you create it by cutting and pasting from this wiki, you may need to replace tabs with spaces. The indentation of lines matters. You may need to change the version number (on line 1) to match your specific installation. The example below uses two spaces for each indentation level.
 
