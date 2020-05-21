@@ -27,6 +27,7 @@ services:
 ```
 
 Windows:
+
 These instructions originate within the Windows 10 Pro environment. Docker has additional requirements if you're running Windows Home edition. Check the Docker website for installation instructions and requirements that more closely mirror your OS environment.
 
 1. Install Docker Desktop for Windows. 
