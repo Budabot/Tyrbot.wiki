@@ -30,8 +30,7 @@ Windows:
 
 These instructions originate within the Windows 10 Pro environment. Docker has additional requirements if you're running Windows Home edition. Check the Docker website for installation instructions and requirements that more closely mirror your OS environment.
 
-1. Install Docker Desktop for Windows. 
-https://hub.docker.com/search?type=edition&offering=community&operating_system=windows
+1. [Install Docker Desktop for Windows](https://hub.docker.com/search?type=edition&offering=community&operating_system=windows).
 ** Note that Docker will require Hyper-V to be enabled. You may need to enable this feature in your system's BIOS settings before installation. You may receive some unusual or cryptic database connection errors if this is not done before building and running Tyrbot.
 
 2. Verify that Docker is installed and running correctly by opening a cmd window and issuing the following commands: 
