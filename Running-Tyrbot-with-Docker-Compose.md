@@ -31,12 +31,10 @@ These instructions originate within the Windows 10 Pro environment. Docker has a
 
 1. Install Docker Desktop for Windows. 
 https://hub.docker.com/search?type=edition&offering=community&operating_system=windows
-**Note that Docker will require Hyper-V to be enabled. You may need to enable this feature in your system's BIOS settings before installation. You may receive some unusual or cryptic database connection errors if this is not done before building and running Tyrbot.
+** Note that Docker will require Hyper-V to be enabled. You may need to enable this feature in your system's BIOS settings before installation. You may receive some unusual or cryptic database connection errors if this is not done before building and running Tyrbot.
 
 2. Verify that Docker is installed and running correctly by opening a cmd window and issuing the following commands: 
-docker --version
-docker-compose --version
-
+docker --version and docker-compose --version
 You should see something like this as a result:
 Docker version 19.03.8, build afacb8b
 docker-compose version 1.25.5, build 8a1c60f6
@@ -73,9 +71,9 @@ cmd /x
 cd c:\games\bots
 docker-compose up -d
 
-Docker Desktop should be running before you build the bot. You should see an icon in the Windows task tray. If you right click the icon and select Dashboard, you'll be able to see and control the bot container within Docker.
+** Docker Desktop should be running before you build the bot. You should see an icon in the Windows task tray. If you right click the icon and select Dashboard, you'll be able to see and control the bot container within Docker.
 
-**When setting up the bot for the first time, you'll be asked for AO account information as well as database connection parameters. When entering your hostname, you are encouraged to use the local IP address of your Windows host, rather than localhost or 127.0.0.1.
+** When setting up the bot for the first time, you'll be asked for AO account information as well as database connection parameters. When entering your hostname, you are encouraged to use the local IP address of your Windows host, rather than localhost or 127.0.0.1.
 Example: 192.168.0.10 (use ipconfig within a cmd shell to determine which address applies to your installation)
 
 
