@@ -60,9 +60,13 @@ A command form is simply a regex that describes the parameters that may be passe
 
 Multiple command forms should be used when a command needs to be able to accept different parameters or perform different logic in different situations. This is in contrast to optional parameters which should not affect the underlying operation in a material way.
 
-TODO add example
+For instance, `!recipe` can take a recipe_id or a search parameter.  These are different command forms of the same command:
+```
+!recipe accelerated ncu memory
+!recipe 1
+```
 
 ## Subcommands
 Subcommands allow one or more command forms to be configured separately from the main command, with respect to the enabled status and access level. Using a subcommand requires a separate command form and command handler.
 
-TODO add example
+For instance, `!news` lets you view the current news items as well as add or remove news items. Adding or removing news items should probably require a higher access level than just viewing the news items.  Therefore, there are several different command forms for `!news` and they are configured as separate subcommands so they can be configured independently of the main command.
