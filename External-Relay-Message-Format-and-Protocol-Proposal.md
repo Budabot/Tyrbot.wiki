@@ -12,57 +12,57 @@ This page is a proposal for linking multiple bots together.  In this case, linki
 The `message` type is used for relaying chat messages. All implementations should support this message.
 ```
 {
-  "type": "message",
-  "sender": {
-    "char_id": 0,
-    "name": ""
-  },
-  "channel": "",
-  "message": ""
+    "type": "message",
+    "sender": {
+        "char_id": 0,
+        "name": ""
+    },
+    "channel": "",
+    "message": ""
 }
 ```
 
 ### logon
 ```
 {
-  "type": "logon",
-  "sender": {
-    "char_id": 0,
-    "name": ""
-  },
-  "channel": ""
+    "type": "logon",
+    "sender": {
+        "char_id": 0,
+        "name": ""
+    },
+    "channel": ""
 }
 ```
 
 ### logoff
 ```
 {
-  "type": "logoff",
-  "sender": {
-    "char_id": 0,
-    "name": ""
-  },
-  "channel": ""
+    "type": "logoff",
+    "sender": {
+        "char_id": 0,
+        "name": ""
+    },
+    "channel": ""
 }
 ```
 
 ### online_list
 ```
 {
-  "type": "online_list",
-  "channels": [
-    {
-      "name":
-      "members": [
-        "sender": {
-          "char_id": 0,
-          "name": ""
+    "type": "online_list",
+    "channels": [
+        {
+            "name":
+            "members": [
+                "sender": {
+                    "char_id": 0,
+                    "name": ""
+                },
+                ...
+            ]
         },
         ...
-      ]
-    },
-    ...
-  ]
+    ]
 }
 ```
 
