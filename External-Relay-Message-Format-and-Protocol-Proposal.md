@@ -70,6 +70,7 @@ or
 ```
 {
     "type": "online_state",
+    "mode": "delta|replace",
     "users": [
       "online": false,
       "sender": {
