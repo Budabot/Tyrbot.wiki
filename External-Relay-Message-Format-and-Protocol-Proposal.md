@@ -47,6 +47,7 @@ The `message` type is used for relaying chat messages. All implementations shoul
 ```
 
 ### online_list
+The response includes the full list of online members for this bot. Any bot who receives this message should erase the list of members they currently have for this bot and use this list instead.
 ```
 {
     "type": "online_list",
@@ -67,7 +68,7 @@ The `message` type is used for relaying chat messages. All implementations shoul
 ```
 
 ### online_list_request
-An `online_list_request` message is sent when the bot would like the other bots of the relay to send a full online list. This would most commonly be sent when a bot first joins the relay, but could be sent at any time.
+An `online_list_request` message is sent when the bot would like the other bots of the relay to send a full online list. Any bot who receives this message should immediately send an `online_list` message. This would most commonly be sent when a bot first joins the relay, but could be sent at any time.
 ```
 {
   "type": "online_list_request"
