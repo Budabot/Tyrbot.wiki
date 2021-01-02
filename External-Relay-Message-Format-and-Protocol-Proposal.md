@@ -58,7 +58,7 @@ The response includes the full list of online members for this bot. Any bot who 
         {
             "name":
             "members": [
-                "sender": {
+                {
                     "id": 0,
                     "name": "",
                     "type": "ao|discord|..."
@@ -76,13 +76,16 @@ or
     "type": "online_state",
     "mode": "delta|replace",
     "users": [
-      "online": false,
-      "sender": {
-          "id": 0,
-          "name": "",
-          "type": "ao|discord|..."
-      },
-      "channel": { TBD }
+       {
+           "online": false,
+           "sender": {
+               "id": 0,
+               "name": "",
+               "type": "ao|discord|..."
+           },
+           "channel": TBD
+       },
+       ...
     ]
 }
 ```
