@@ -13,7 +13,7 @@ The `message` type is used for relaying chat messages. All implementations shoul
 ```
 {
     "type": "message",
-    "sender": {
+    "user": {
         "id": 0,
         "name": "",
         "type": "ao|discord|..."
@@ -27,7 +27,7 @@ The `message` type is used for relaying chat messages. All implementations shoul
 ```
 {
     "type": "logon",
-    "sender": {
+    "user": {
         "id": 0,
         "name": "",
         "type": "ao|discord|..."
@@ -40,7 +40,7 @@ The `message` type is used for relaying chat messages. All implementations shoul
 ```
 {
     "type": "logoff",
-    "sender": {
+    "user": {
         "id": 0,
         "name": "",
         "type": "ao|discord|..."
@@ -57,7 +57,7 @@ The response includes the full list of online members for this bot. Any bot who 
     "channels": [
         {
             "name":
-            "members": [
+            "users": [
                 {
                     "id": 0,
                     "name": "",
@@ -78,7 +78,7 @@ or
     "users": [
        {
            "online": false,
-           "sender": {
+           "user": {
                "id": 0,
                "name": "",
                "type": "ao|discord|..."
@@ -99,7 +99,7 @@ An `online_list_request` message is sent when the bot would like the other bots 
 ```
 
 # TODO
-* maybe `sender` should be renamed to something else
+* ~~maybe `sender` should be renamed to something else~~ `sender` renamed to `user`
 * perhaps `logon` and `logoff` should be merged into `online_list`
 * right now, `sender` only has `name` and `char_id`, but it could include a full char_info listing
 * `channel` could be expanded to be an object, with both a `name` and an `id` field, to support the channel being renamed upstream. converting it to an object might be a good idea anyway, to make parsing easier, given it already being an object in the `online_list` message.
