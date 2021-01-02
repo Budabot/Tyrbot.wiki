@@ -66,6 +66,20 @@ The response includes the full list of online members for this bot. Any bot who 
     ]
 }
 ```
+or
+```
+{
+    "type": "online_state",
+    "users": [
+      "online": false,
+      "sender": {
+          "char_id": 0,
+          "name": ""
+      },
+      "channel": { TBD }
+    ]
+}
+```
 
 ### online_list_request
 An `online_list_request` message is sent when the bot would like the other bots of the relay to send a full online list. Any bot who receives this message should immediately send an `online_list` message. This would most commonly be sent when a bot first joins the relay, but could be sent at any time.
