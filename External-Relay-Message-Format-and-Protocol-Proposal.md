@@ -14,8 +14,9 @@ The `message` type is used for relaying chat messages. All implementations shoul
 {
     "type": "message",
     "sender": {
-        "char_id": 0,
-        "name": ""
+        "id": 0,
+        "name": "",
+        "type": "ao|discord|..."
     },
     "channel": "",
     "message": ""
@@ -27,8 +28,9 @@ The `message` type is used for relaying chat messages. All implementations shoul
 {
     "type": "logon",
     "sender": {
-        "char_id": 0,
-        "name": ""
+        "id": 0,
+        "name": "",
+        "type": "ao|discord|..."
     },
     "channel": ""
 }
@@ -39,8 +41,9 @@ The `message` type is used for relaying chat messages. All implementations shoul
 {
     "type": "logoff",
     "sender": {
-        "char_id": 0,
-        "name": ""
+        "id": 0,
+        "name": "",
+        "type": "ao|discord|..."
     },
     "channel": ""
 }
@@ -56,8 +59,9 @@ The response includes the full list of online members for this bot. Any bot who 
             "name":
             "members": [
                 "sender": {
-                    "char_id": 0,
-                    "name": ""
+                    "id": 0,
+                    "name": "",
+                    "type": "ao|discord|..."
                 },
                 ...
             ]
@@ -74,8 +78,9 @@ or
     "users": [
       "online": false,
       "sender": {
-          "char_id": 0,
-          "name": ""
+          "id": 0,
+          "name": "",
+          "type": "ao|discord|..."
       },
       "channel": { TBD }
     ]
