@@ -5,7 +5,7 @@ This page is a proposal for linking multiple bots together.  In this case, linki
 * The message format should be usable across many different mediums, including but not limited to private group chat, tell chat, websockets, and AMQP. Some mediums may require splitting a message into multiple pieces due to a single message being too large.  The splitting, ordering, and recombining of those messages are left as implementation details of the respective mediums.
 * The message format should support encryption, such that messages can be passed securely through public mediums.  Any encryption mechanism should be supported across a wide variety of programming languages.
 * The message format should be extensible so that new message types can be added as needed.
-* Relay should be accomplished without sharing access to the same database. This should work equally well when bots who are part of the relay are each hosted on a separate server.
+* Relay should be accomplished without sharing access to the same database. Put another way, this should work equally well when bots who are part of the relay are each hosted on a separate server.
 
 # Message Types
 ### message
