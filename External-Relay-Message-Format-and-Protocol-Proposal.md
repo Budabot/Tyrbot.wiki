@@ -14,7 +14,7 @@ The `message` type is used for relaying chat messages.
 {
     "type": "message",
     "user": {
-        "id": 0,                 //optional, but recommended
+        "id": 0,                          // optional, but recommended
         "name": "Tyrence"
     },
     "source": {
@@ -92,4 +92,5 @@ An `online_list_request` message is sent when the bot would like the other bots 
 * when bot is an org bot, `source.channel` should be blank when referencing the org channel, and "Guest" when referencing the private channel, all other channels should have an appropriate value. this allows for <blank> to mean "the main channel".
 * when bot is not an org bot, `source.channel` should be blank when referencing the private channel, and all other channels should have an appropriate channel. this allows for <blank> to mean "the main channel".
 * given the "always on" nature of discord, it does not seem beneficial to include discord users when sending `online_list` or `user_status` messages. whether other users outside of AO should be included is TBD.
+* the `user` object for the `message` type should not be set when relaying a system message or a message from the bot itself
 
