@@ -21,7 +21,8 @@ The `message` type is used for relaying chat messages.
         "name": "Friends With Benefits",  // for raid bots, could be bot name instead of org name
         "label": "FWB",                   // optional, when not present, use name as label
         "channel": "Guest",               // optional
-        "type": "org|priv|discord|..."
+        "type": "org|priv|discord|...",
+        "server": "5|6"                   // optional if source is not an ao channel
     },
     "message": "Hi guys"
 }
@@ -47,10 +48,13 @@ The response includes the full list of online members for this bot. Any bot who 
     "type": "online_list",
     "sources": [
         {
-            "name": "Friends With Benefits",  // for raid bots, could be bot name instead of org name
-            "label": "FWB",                   // optional, when not present, use name as label
-            "channel": "Guest",               // optional
-            "type": "org|priv",
+            "source": {
+                "name": "Friends With Benefits",  // for raid bots, could be bot name instead of org name
+                "label": "FWB",                   // optional, when not present, use name as label
+                "channel": "Guest",               // optional
+                "type": "org|priv",
+                "server": "5|6"                   // optional if source is not an ao channel
+            }
             "users": [
                 {
                     "id": 0,
