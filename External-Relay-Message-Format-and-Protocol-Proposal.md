@@ -46,7 +46,7 @@ The response includes the full list of online members for this bot. Any bot who 
 ```
 {
     "type": "online_list",
-    "sources": [
+    "online": [
         {
             "source": {
                 "name": "Friends With Benefits",  // for raid bots, could be bot name instead of org name
