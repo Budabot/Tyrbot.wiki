@@ -84,8 +84,8 @@ An `online_list_request` message is sent when the bot would like the other bots 
 * ~~`channel` could be expanded to be an object, with both a `name` and an `id` field, to support the channel being renamed upstream. converting it to an object might be a good idea anyway, to make parsing easier, given it already being an object in the `online_list` message.~~
 * ~~another improvement with `channel` would be to add a way to distinguish between the several different chat channels of a bot: org channel, priv channel, possibly a discord channel, and possibly others as well. one solution could be to make `channel` an object and add a `sub_channel` field or similar~~
 * ~~there is a chance for a broadcast storm if all bots happen to join around the same time.~~ I don't think there is a good solution for this given the low severity of the problem.
-* `user.type` seems redundant give that type is really a property of the source as much as the user. if `source.type` is "org" or "priv" it implies that `user.type` is ao, and any other value implies something else.
-* how to handle linking bots between different dimensions (eg. rk5 and rk2019)? if we handle it, we should indicate it in the `source`, rather than the `user`
+* ~~`user.type` seems redundant give that type is really a property of the source as much as the user. if `source.type` is "org" or "priv" it implies that `user.type` is ao, and any other value implies something else.~~ `user.type` has been removed
+* ~~how to handle linking bots between different dimensions (eg. rk5 and rk2019)? if we handle it, we should indicate it in the `source`, rather than the `user`~~ added `source.server` to handle linking bots between different servers
 
 
 # Implementation Thoughts
