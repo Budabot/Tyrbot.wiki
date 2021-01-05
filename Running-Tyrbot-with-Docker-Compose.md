@@ -2,11 +2,11 @@ These are general instructions on how to use docker and docker-compose to run on
 
 Linux:
 1. Install docker. `sudo apt-get install docker`.  Verify that docker and docker-compose are installed with `docker --version` and `docker-compose --version`
-2. Create a "bots" directory.  I created mine in my home directory: `mkdir ~/bots`
-3. Clone copies of Tyrbot into sub-directories of "bots" for each Tyrbot that you want to run: `cd ~/bots && git clone https://github.com/Budabot/Tyrbot.git bot1`.  Choose an appropriate name for the bot and bot directory (in the example I used "bot1" as the name).
-4. In `~/bots` create a file called `docker-compose.yaml` and create one entry for each bot you intend to run (see the example below): 
-5. For each bot, make sure start.sh is executable: `chmod +x ~/bots/bot1/start.sh`
-6. From the "bots" directory, start the bots: `docker-compose up -d`
+1. Create a "bots" directory.  I created mine in my home directory: `mkdir ~/bots`
+1. Create subdirectories in "bots" for each Tyrbot that you want to run: `cd ~/bots && mkdir bot1`.
+1. In each bot subdirectory, create a "logs" subdirectory and a "data" subdirectory: `cd bot1 && mkdir data && mkdir logs`
+1. In `~/bots` create a file called `docker-compose.yaml` and create one entry for each bot you intend to run (see the example below): 
+1. From the "bots" directory, start the bots: `docker-compose up -d`
 
 ```
 Example file: docker-compose.yaml
@@ -14,17 +14,29 @@ Example file: docker-compose.yaml
 
 version: '3.7'
 services:
-	bot1:
-		build: ./bot1/.
-		volumes:
-			- /home/<your_username>/bots/bot1:/app
-		restart: unless-stopped
+    bot1:
+        image: bigwheels16/tyrbot:latest
+        volumes:
+            - /home/<your_username>/bots/bot1/data:/app/data
+            - /home/<your_username>/bots/bot1/logs:/app/logs
+        environment:
+            - TYRBOT_USERNAME=username
+            - TYRBOT_PASSWORD=password
+            - TYRBOT_CHARACTER=bot_character
+            - TYRBOT_SUPERADMIN=your_character
+        restart: unless-stopped
 
-	bot2:
-		build: ./bot2/.
-		volumes:
-			- /home/<your_username>/bots/bot2:/app
-		restart: unless-stopped
+    bot2:
+        image: bigwheels16/tyrbot:latest
+        volumes:
+            - /home/<your_username>/bots/bot2/data:/app/data
+            - /home/<your_username>/bots/bot2/logs:/app/logs
+        environment:
+            - TYRBOT_USERNAME=username
+            - TYRBOT_PASSWORD=password
+            - TYRBOT_CHARACTER=bot_character
+            - TYRBOT_SUPERADMIN=your_character
+        restart: unless-stopped
 ```
 
 Windows:
