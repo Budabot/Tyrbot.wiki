@@ -1,4 +1,4 @@
-Any module you write should go in the `./modules/custom/` folder.  This prevents the modules from conflicting with the defaults modules and also makes it easy to upgrade the bot.
+Any module you write should go in the `./modules/custom/` folder.  This prevents the modules from conflicting with the default modules and also makes it easy to upgrade the bot.
 
 ### Example of creating a custom module
 - Create a the folder `./modules/custom/my_services/`
