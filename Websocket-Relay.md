@@ -6,7 +6,11 @@ The websocket relay will relay chat channels as well as commands and command out
 
 The Tyrbot project hosts a public websocket server that anyone can use. The source code is here (https://github.com/Budabot/websocket-relay-server) in case you want to host your own server.
 
-The `websocket_relay_server_address` setting controls which websocket server and relay to use. By default it will connect to `wss://relay.jkbff.com/subscribe/relay`. The `relay` at the end indicates the name of the relay to use. `wss://relay.jkbff.com/subscribe/relay` is the one that we use for testing and you are free to join it and say hello. `wss://relay.jkbff.com/subscribe/echo` is a special relay that will relay the bot with itself. This can be used for testing.
+The `websocket_relay_server_address` setting controls which websocket server and relay to use. By default it will connect to `wss://relay.jkbff.com/subscribe/relay`. The `relay` at the end indicates the name of the relay to use.
+
+`wss://relay.jkbff.com/subscribe/relay` is the one that we use for testing and you are free to join it and say hello.
+
+`wss://relay.jkbff.com/subscribe/echo` is a special relay that will relay the bot with itself. This can be used for testing.
 
 # How to setup the Websocket Relay
 These steps will need to be performed on all bots that are part of the relay.
