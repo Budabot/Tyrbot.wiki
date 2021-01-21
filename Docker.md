@@ -4,6 +4,9 @@
 
 If you prefer the bot to run in the background, you can use the `-d` flag instead of the `-it` flags.
 
+### Versions
+Currently, all changes to `master` branched at pushed to `bigwheels16/tyrbot:latest`. If and when we do an official release, we will also include a tagged image with that version.
+
 ### Configuration
 There are two ways to configure the bot. You can either specify ENV vars or you can mount a config file. You cannot use both together as the bot will ignore the config file if it detects any ENV vars that start with "TYRBOT_".
 
@@ -19,6 +22,15 @@ If you do not specify a mount for `/app/data` and you are using SQLite, you are 
 
 ### Permissions
 The image is set to run as User with uid 1000. If you encounter permission issues for volumes you've mounted, adding write permissions for user uid 1000 to those volumes should fix that issue. If you cannot do that, you can also add the `--user root` option to the `docker run` command, but this less secure.
+
+### Building your own image
+To build your own image, simply checkout a copy of Tyrbot and then run (assuming you are in the root of the Tyrbot directory):
+
+`docker build -t tyrbot-custom .`
+
+By default the Dockerfile uses Python 3.9.1 to build and run Tyrbot. You can override this by setting the `PYTHON_VERSION` build arg.
+
+Example: `docker build --build-arg "PYTHON_VERSION=3.6.6" -t tyrbot .`
 
 # Running with Docker-Compose
 see: https://github.com/Budabot/Tyrbot/wiki/Running-Tyrbot-with-Docker-Compose
