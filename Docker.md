@@ -2,7 +2,7 @@
 1. Make sure you have the latest version: `docker pull bigwheels16/tyrbot:latest`
 1. Run the bot: `docker run -it --restart=always -v /path/on/host/data:/app/data -e TYRBOT_USERNAME="username" -e TYRBOT_PASSWORD="password" -e TYRBOT_CHARACTER="bot_character" -e TYRBOT_SUPERADMIN="your_character" bigwheels16/tyrbot:latest`
 
-If you prefer the bot to run in the background, you can use the `-d` flag instead of the `-it` flags.
+If you prefer to run the bot in the background, you can use the `-d` flag instead of the `-it` flags.
 
 ### Versions
 Currently, all changes to `master` branched at pushed to `bigwheels16/tyrbot:latest`. If and when we do an official release, we will also include a tagged image with that version.
@@ -31,6 +31,8 @@ To build your own image, simply checkout a copy of Tyrbot and then run (assuming
 By default the Dockerfile uses Python 3.9.1 to build and run Tyrbot. You can override this by setting the `PYTHON_VERSION` build arg.
 
 Example: `docker build --build-arg "PYTHON_VERSION=3.6.6" -t tyrbot .`
+
+We have tested `3.6.6`, `3.7.9`, `3.8.7`, and `3.9.1`. The bot will start with all versions, but it has known issues with `3.8.7`.  We recommend using `3.9.1`, the default.
 
 # Running with Docker-Compose
 see: https://github.com/Budabot/Tyrbot/wiki/Running-Tyrbot-with-Docker-Compose
