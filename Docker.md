@@ -1,0 +1,27 @@
+# Running with Docker
+1. Make sure you have the latest version: `docker pull bigwheels16/tyrbot:latest`
+1. Run the bot: `docker run -it --restart=always -v /path/on/host/data:/app/data -e TYRBOT_USERNAME="username" -e TYRBOT_PASSWORD="password" -e TYRBOT_CHARACTER="bot_character" -e TYRBOT_SUPERADMIN="your_character" bigwheels16/tyrbot:latest`
+
+If you prefer the bot to run in the background, you can use the `-d` flag instead of the `-it` flags.
+
+### Configuration
+There are two ways to configure the bot. You can either specify ENV vars or you can mount a config file. You cannot use both together as the bot will ignore the config file if it detects any ENV vars that start with "TYRBOT_".
+
+All ENV vars should start with "TYRBOT_", be in all capital letters, and use underscore (`_`) to denote a sub category in the config (ex: TYRBOT_DATABASE_TYPE=sqlite). If you need to override the `module_paths` value then you must mount a `conf/config.hjson` file as there is no way to set that via ENV vars.
+
+### Volumes
+Here are common mounts you may want to include
+* `-v /path/on/host/data:/app/data` for saving user data (strongly encouraged)
+* `-v /path/on/host/logs:/app/logs` for capturing logs
+* `-v /path/on/host/conf:/app/conf` for specifying a config file or overriding logging configuration
+
+If you do not specify a mount for `/app/data` and you are using SQLite, you are at risk of losing any data stored in your database.
+
+### Permissions
+The image is set to run as User with uid 1000. If you encounter permission issues for volumes you've mounted, adding write permissions for user uid 1000 to those volumes should fix that issue. If you cannot do that, you can also add the `--user root` option to the `docker run` command, but this less secure.
+
+# Running with Docker-Compose
+see: https://github.com/Budabot/Tyrbot/wiki/Running-Tyrbot-with-Docker-Compose
+
+# Running with Kubernetes
+see: https://github.com/Budabot/Tyrbot/tree/master/docs/k8s
