@@ -10,7 +10,17 @@ Currently, all changes to `master` branched at pushed to `bigwheels16/tyrbot:lat
 ### Configuration
 There are two ways to configure the bot. You can either specify ENV vars or you can mount a config file. You cannot use both together as the bot will ignore the config file if it detects any ENV vars that start with "TYRBOT_".
 
-All ENV vars should start with "TYRBOT_", be in all capital letters, and use underscore (`_`) to denote a sub category in the config (ex: TYRBOT_DATABASE_TYPE=sqlite). If you need to override the `module_paths` value then you must mount a `conf/config.hjson` file as there is no way to set that via ENV vars.
+All ENV vars should start with "TYRBOT_", be in all capital letters, and use underscore (`_`) to denote a sub category in the config (ex: TYRBOT_DATABASE_TYPE=sqlite).  For config values that use an underscore in the name, you should use a dash in the ENV var.  For config values that expect an array, you should use a number to indicate that.  Example:
+```
+TYRBOT_MODULE-PATHS_1="modules/core"
+TYRBOT_MODULE-PATHS_2="modules/standard"
+TYRBOT_MODULE-PATHS_3="modules/custom"
+
+TYRBOT_BOTS_1_USERNAME=username
+TYRBOT_BOTS_1_PASSWORD=password
+TYRBOT_BOTS_1_CHARACTER=botchar
+TYRBOT_BOTS_1_IS-MAIN=true
+```
 
 ### Volumes
 Here are common mounts you may want to include
