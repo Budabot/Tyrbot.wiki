@@ -1,6 +1,6 @@
 # Running with Docker
 1. Make sure you have the latest version: `docker pull bigwheels16/tyrbot:latest`
-1. Run the bot: `docker run -it --restart=always -v /path/on/host/data:/app/data -e TYRBOT_USERNAME="username" -e TYRBOT_PASSWORD="password" -e TYRBOT_CHARACTER="bot_character" -e TYRBOT_SUPERADMIN="your_character" bigwheels16/tyrbot:latest`
+1. Run the bot: `docker run -it --restart=always -v /path/on/host/data:/app/data -e TYRBOT_BOTS_1_USERNAME=username -e "TYRBOT_BOTS_1_PASSWORD=password" -e TYRBOT_BOTS_1_CHARACTER=bot_character -e TYRBOT_BOTS_1_IS-MAIN=true -e TYRBOT_SUPERADMIN=your_character bigwheels16/tyrbot:latest`
 
 If you prefer to run the bot in the background, you can use the `-d` flag instead of the `-it` flags.
 
