@@ -1,6 +1,6 @@
 # About the Websocket Relay
 
-The websocket relay uses websockets to connect multiple bots through a websocket server. Right now this relay method is only compatible with other Tyrbots. If you need to link non-Tyrbot bots, you should consider the `alliance` module in `modules/extra`.
+The websocket relay uses websockets to connect multiple bots through a websocket server. Right now this relay method is only compatible with other Tyrbots. If you need to link non-Tyrbot bots, you should consider using the `alliance` module that is also included in the bot.
 
 The websocket relay will relay chat channels as well as commands and command output.  It will also sync online lists. You can use `!messagehub` to control which channels messages are relayed to and from.
 
