@@ -13,6 +13,4 @@ The database is where the bot will store the data.  If you don't know what to pu
 If you are connecting to RK6 (RK2019) you will enter `6` for the **dimension** and `7106` for the **port**.  The host can stay the same so just press _&lt;Enter&gt;_ to use the default for **host**.
 
 ### AO Chat Proxy
-If you are connecting using the AO Chat Proxy, you should enter `localhost` for the **host** and `9993` for the **port**, assuming that you are running the proxy locally on port 9993. If you have already gone through the setup wizard, you can set these values in the `conf/config.py` file, under the **server** section.
-
-After that the bot should start.  If you mess up or want to go through the setup wizard again, simply delete the `conf/config.py` file and then run the bot again.
+Since Tyrbot now has AO Chat Proxy functionality built-in, support for an external AO Chat Proxy is now deprecated. To add a slave bot, simply add a bot under the "bots" section of the `config.py` file and set `is_main` to `False`.
