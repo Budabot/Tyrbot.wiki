@@ -12,14 +12,14 @@ The Discord module enables relaying between AO and one or more Discord servers.
 4. It should open up a page showing information about the new app you created.  If not, select the app from the list of apps to open it.
 5. Select "Bot" from the left-hand navigation, then click "Add Bot".  Discord will warn you that this is not reversible, which is fine.
 6. Select "OAuth2" from the left-hand navigation.  Under "Scopes" select "bot".
-7. A new "Bot Permissions" area should open underneath. Select "View Channels", "Send Messages", and "Embed Links".
+7. A new "Bot Permissions" area should open underneath. Select "View Channels", "Send Messages", and "Embed Links". If you want the bot to be able to show invites, also select the "Manage Server" permission.
 8. Above that you will see a link that looks like this: https://discord.com/api/oauth2/authorize?client_id=0000000000000&permissions=19456&scope=bot Click the "Copy" button.
 9. In a new browser window, paste the link into the browser. Select the sever you want to add the bot to from the Dropdown. Only Discord servers that you have the "Managed Server" permission will appear in the list.  Click "Authorize" to confirm.  You should see a message that says "Authorized" if it worked correctly.
 10. Back in the Discord Developer Portal, select "Bot" from left-hand navigation.  Disable "Public Bot".  Enable "Server Members Intent". Do not skip this step.
 11. At the top of the page, click "Copy" under the token to copy the bot token. Do NOT share the token with anyone.
 12. You should now see a new offline bot user in your Discord server for your bot.
 
-### Setup Tyrbot's Discord Module
+### Set Up Tyrbot's Discord Module
 1. Ingame, write `/tell <botname> config mod standard.discord`
 2. You'll see `Discord bot token: <hidden> (change)` at the top
 3. If you click "change", you'll be told how you can change this setting, but for good measure, the command is always: `/tell <botname> config setting discord_bot_token set YOUR_SECRET_BOT_TOKEN_HERE`. This setting will always stay "hidden", as in invisible, so no one can actually read/copy the token. Be aware, a superadmin can query the DB for the bot token, as it is stored as plain text - if you're not the superadmin, make sure you trust the superadmin, as they might be able to take advantage of the bot token. The bot token is the value you copied from step 11 above.
