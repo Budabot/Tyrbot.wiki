@@ -49,4 +49,4 @@ Non-main bots extend the buddy list for orgs that have more than 1k members. The
 
 Note that the first bot must be a main bot.  Also not that you CAN have both multiple main bots and multiple non-main bots at the same time.
 
-The setup wizard does not support defining multiple bots, so you will need to manually edit the config file if you want to connect with multiple bots (./conf/config.py).
+The setup wizard does not support defining multiple bots, so you will need to manually edit the config file in order to take advantage of either of these features (./conf/config.py).
