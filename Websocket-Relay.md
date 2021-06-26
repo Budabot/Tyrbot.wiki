@@ -15,7 +15,7 @@ The `websocket_relay_server_address` setting controls which websocket server and
 # How to setup the Websocket Relay
 These steps will need to be performed on all bots that are part of the relay.
 
-1. Configure the websocket relay address. Remember that the last parameter in the URL is the relay name which can be anything.  You should choose a relay name that is specific to you.  Example: `!config setting websocket_relay_server_address set wss://relay.jkbff.com/subscribe/my-org-name`
+1. Configure the websocket relay address. Remember that the last parameter in the URL is the relay name which can be anything.  You should choose a relay name that is specific to you.  Be sure that this setting is the EXACT same on all bots that you want to be relayed together! Example: `!config setting websocket_relay_server_address set wss://relay.jkbff.com/subscribe/my-org-name`
 2. Enable the relay. `!config setting websocket_relay_enabled set true`
 3. Configure the bot channels that you would like include relay messages from. Typically you will want to link the websocket_relay with the org and private channels. You will need to make sure they are configured in both directions.
 These four commands are typically what you want:
