@@ -1,5 +1,7 @@
 # About the Websocket Relay
 
+_Note: The public websocket relay service (wss://relay.jkbff.com) has been shut down due to low usage. You can still use the web socket relay functionality, but you will also need to run the web socket relay server (https://github.com/Budabot/websocket-relay-server)._
+
 The websocket relay uses websockets to connect multiple bots through a websocket server. Right now this relay method is only compatible with other Tyrbots. If you need to link non-Tyrbot bots, you should consider using the `alliance` module that is also included in the bot.
 
 The websocket relay will relay chat channels as well as commands and command output.  It will also sync online lists. You can use `!messagehub` to control which channels messages are relayed to and from.
