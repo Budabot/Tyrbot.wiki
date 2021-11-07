@@ -20,9 +20,10 @@ services:
             - /home/<your_username>/bots/bot1/data:/app/data
             - /home/<your_username>/bots/bot1/logs:/app/logs
         environment:
-            - TYRBOT_USERNAME=username
-            - TYRBOT_PASSWORD=password
-            - TYRBOT_CHARACTER=bot_character
+            - TYRBOT_BOTS_1_USERNAME=username
+            - TYRBOT_BOTS_1_PASSWORD=password
+            - TYRBOT_BOTS_1_CHARACTER=bot_character
+            - TYRBOT_BOTS_1_IS-MAIN=true
             - TYRBOT_SUPERADMIN=your_character
         restart: unless-stopped
 
