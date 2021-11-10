@@ -31,7 +31,7 @@ Here are common mounts you may want to include
 If you do not specify a mount for `/app/data` and you are using SQLite, you are at risk of losing any data stored in your database.
 
 ### Permissions
-The image is set to run as User with uid 1000. If you encounter permission issues for volumes you've mounted, adding write permissions for user uid 1000 to those volumes should fix that issue. If you cannot do that, you can also add the `--user root` option to the `docker run` command, but this less secure.
+The image is set to run as User with uid 1000. If you encounter permission issues for volumes you've mounted, adding write permissions for user uid 1000 to those volumes should fix that issue. If you cannot do that, you can also add the `--user root` option to the `docker run` command, but this is less secure.
 
 ### Building your own image
 To build your own image, simply checkout a copy of Tyrbot and then run (assuming you are in the root of the Tyrbot directory):
