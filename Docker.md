@@ -5,7 +5,7 @@
 If you prefer to run the bot in the background, you can use the `-d` flag instead of the `-it` flags.
 
 ### Versions
-Currently, all changes to `master` branched at pushed to `bigwheels16/tyrbot:latest`. If and when we do an official release, we will also include a tagged image with that version.
+Currently, all changes to `master` branched are pushed to `bigwheels16/tyrbot:latest`. If and when we do an official release, we will also include a tagged image with that version.
 
 ### Configuration
 There are two ways to configure the bot. You can either specify ENV vars or you can mount a config file. You cannot use both together as the bot will ignore the config file if it detects any ENV vars that start with "TYRBOT_".
