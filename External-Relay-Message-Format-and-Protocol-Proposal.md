@@ -32,7 +32,7 @@ The `message` type is used for relaying chat messages.
 ```
 {
     "type": "user_status",
-    "status":  "online|offline",
+    "status":  "logon|logoff",
     "user": {
         "id": 0,
         "name": "Tyrence"
@@ -54,7 +54,7 @@ The response includes the full list of online members for this bot. Any bot who 
                 "channel": "Guest",               // optional
                 "type": "org|priv",
                 "server": "5|6"                   // optional if source is not an ao channel
-            }
+            },
             "users": [
                 {
                     "id": 0,
