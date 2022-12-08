@@ -15,7 +15,7 @@ The Discord module enables relaying between AO and one or more Discord servers.
 7. A new "Bot Permissions" area should open underneath. Select "View Channels", "Send Messages", and "Embed Links". If you want the bot to be able to show invites, also select the "Manage Server" permission.
 8. Above that you will see a link that looks like this: https://discord.com/api/oauth2/authorize?client_id=0000000000000&permissions=19456&scope=bot Click the "Copy" button.
 9. In a new browser window, paste the link into the browser. Select the sever you want to add the bot to from the Dropdown. Only Discord servers that you have the "Managed Server" permission will appear in the list.  Click "Authorize" to confirm.  You should see a message that says "Authorized" if it worked correctly.
-10. Back in the Discord Developer Portal, select "Bot" from left-hand navigation. Disable "Public Bot". Enable "Server Members Intent". Then click "Save Changes". Do not skip this step.
+10. Back in the Discord Developer Portal, select "Bot" from left-hand navigation. Disable "Public Bot". Enable "Server Members Intent". Then click "Save Changes" AND "Message Content Intent". DO NOT SKIP THIS STEP.
 11. At the top of the page, click "Copy" under the token to copy the bot token. Do NOT share the token with anyone.
 12. You should now see a new offline bot user in your Discord server for your bot.
 
