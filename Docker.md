@@ -38,11 +38,9 @@ To build your own image, simply check out a copy of Tyrbot and then run (assumin
 
 `docker build -t tyrbot-custom .`
 
-By default the Dockerfile uses Python 3.9.1 to build and run Tyrbot. You can override this by setting the `PYTHON_VERSION` build arg.
+By default the Dockerfile uses Python 3.9.10 to build and run Tyrbot. You can override this by setting the `PYTHON_VERSION` build arg.
 
-Example: `docker build --build-arg "PYTHON_VERSION=3.6.6" -t tyrbot .`
-
-We have tested `3.6.6`, `3.7.9`, `3.8.7`, and `3.9.1`. The bot will start with all versions, but it has known issues with `3.8.7`.  We recommend using `3.9.1`, the default.
+Example: `docker build --build-arg "PYTHON_VERSION=3.10.13" -t tyrbot .`
 
 # Running with Docker-Compose
 see: https://github.com/Budabot/Tyrbot/wiki/Running-Tyrbot-with-Docker-Compose
