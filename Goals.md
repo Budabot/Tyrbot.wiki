@@ -4,3 +4,4 @@
 * Modules in `core` should provide functions commonly useful for any bot and act as a base set of functionality
 * Modules in `standard` should focus on providing functionality useful for an org bot or a personal raid bot
 * Modules in `extra` should include any functionality that does not fall into the first two categories
+
