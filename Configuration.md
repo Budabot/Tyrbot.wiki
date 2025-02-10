@@ -1,5 +1,5 @@
 # config.py
-
+ 
 This page details each section and value of the config file.
 
 ### superadmin
