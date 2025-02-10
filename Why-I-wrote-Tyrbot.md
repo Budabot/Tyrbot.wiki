@@ -14,6 +14,7 @@ I was looking for a language that was:
 - could handle text processing efficiently
 - had support for threads
 - widely used
+
 I considered Golang, and NodeJS, which both fit the criteria pretty well.  However, I ultimately decided on Python due to its text handling support (most of what a bot does is process and produce text).
 
 A big benefit of Python over PHP is that it takes about half as much code to write functionality in Tyrbot as it does to write the same functionality in Budabot. A result of this is that modules are both faster to write, and easier to read. Admittedly, some of this increase in efficiency is due to the Tyrbot core being more capable. So besides a few quirks, I have been pleased with Python.
