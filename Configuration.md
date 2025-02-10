@@ -1,6 +1,6 @@
 # config.py
 
-This page details each section and value of the config file. There is a current default file listed at the end.  
+This page details each section and value of the config file.
 
 ### superadmin
 who is the superadmin of the bot  
