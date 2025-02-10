@@ -41,6 +41,7 @@ When registering a command, it is important that an appropriate default access l
 1. Command names should follow precedence from previous bots, where possible
 1. Command names should be descriptive and avoid any abbreviation that is not ubiquitous (bad example: **!sm**)
 1. Command names should be specific enough to describe its function (bad example: **!add**)
+1. Command names should be nouns, and take verbs as params when appropriate (ex: **!addnews** should be **!news add*)
 
 ## Optional Command Params
 When to use an optional command params:
