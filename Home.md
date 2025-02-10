@@ -1,1 +1,1 @@
-Welcome to the Tyrbot wiki!
+Welcome to the Tyrbot wiki! 
