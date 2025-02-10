@@ -3,7 +3,7 @@ The Discord module enables relaying between AO and one or more Discord servers.
 
 ### Prerequisites:
 - Must be server owner of the Discord server(s) that you want to relay to/from
-- Must be superadmin of the Tyrbot to alter the bot token
+- Must be superadmin of the Tyrbot (to alter the bot token)
 
 ### Setup a Discord app
 1. Go to https://discordapp.com/developers/applications/ and Login with your Discord username/password
@@ -50,7 +50,8 @@ After the bot connects to discord, you can do `!discord` to give you the current
 
 In order to relay chat between Discord and AO, you need to tell the Discord module which Discord channel you want to use for relay.  To do this, first do `!discord relay`, which should show you a list of all the channels the bot can see. Select the channel you want to use for relaying chat.  The channel will also be the channel that processes commands from Discord.  You can use `!messagehub` to control which channels on the bot receive messages from and send messages to Discord. Note that you need to configure the messages in both directions, otherwise the relay will only be one-way.
 
-If you want to be able to use bot commands from Discord, you must first link your Discord user to your AO main character.  From Discord, do `!discord link <your_main_char>` in the channel you selected above, and then follow the instructions.
+### Using bot commands in discord
+If you want to be able to use bot commands from Discord, you must first link your Discord user to your AO main character.  From Discord, do `!discord link <your_main_char>` in the channel you selected above, and then follow the instructions. This will allow you to use commands the configured discord channel(s) and in private messages directly to the bot.
 
 - The library used to build the module can be found [here](https://discordpy.readthedocs.io/en/latest/index.html).
 - The official Discord API documentation can be found [here](https://discordapp.com/developers/docs/intro).
