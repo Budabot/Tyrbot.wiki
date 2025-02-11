@@ -1,5 +1,5 @@
 These are general instructions on how to use docker and docker-compose to run one or more Tyrbots on a linux host.  The instructions for running on Windows follow, below.
-
+ 
 Linux:
 1. Install docker. `sudo apt-get install docker`.  Verify that docker and docker-compose are installed with `docker --version` and `docker-compose --version`
 1. Create a "bots" directory.  I created mine in my home directory: `mkdir ~/bots`
