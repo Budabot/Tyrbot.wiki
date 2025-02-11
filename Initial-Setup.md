@@ -8,7 +8,7 @@
    - bot character's account username
    - bot character's account password
    - bot character's name  
-     - _The character in game that will respond to commands_
+     - _The character in game that will respond to commands. If this will be an orgbot, this character will need to already be in the org._
    - database information  
      - _If you do not have a specific reason to use mysql, press enter and the default (sqlite) will be chosen._  
      - MYSQL: provide the username, password, host, port, and name for the database  
