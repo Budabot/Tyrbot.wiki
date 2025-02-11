@@ -24,8 +24,9 @@ What characters should the bot log in
  - `password`: password of the bot's account to log in to the chat server/game client
  - `character`: character to connect to the chat server as
  - `is_main`: defines if the bot is a main bot (org bot or raid bot) or not (used for additional buddylist slots + chat message balancing)
- - `web_username`: username to use to log in on https://account.anarchy-online.com for the account to be auto unfrozen, if different than `username`
- - `web_password`: password to use to log in on https://account.anarchy-online.com for the account to be auto unfrozen, if different than `password`
+ - `id` **OPTIONAL**: a customized identifier for the bot to be used in logs and console output
+ - `web_username` **OPTIONAL**: username to use to log in on https://account.anarchy-online.com for the account to be auto unfrozen, if different than `username`
+ - `web_password` **OPTIONAL**: password to use to log in on https://account.anarchy-online.com for the account to be auto unfrozen, if different than `password`
 > if `web_username` and `web_password` are not defined, the bot will use the `username` and `password` to log in and attempt auto unfreezing.
 
 ### server
