@@ -27,7 +27,7 @@ What characters should the bot log in
  - `id` **OPTIONAL**: a customized identifier for the bot to be used in logs and console output
  - `web_username` **OPTIONAL**: username to use to log in on https://account.anarchy-online.com for the account to be auto unfrozen, if different than `username`
  - `web_password` **OPTIONAL**: password to use to log in on https://account.anarchy-online.com for the account to be auto unfrozen, if different than `password`
-> if `web_username` and `web_password` are not defined, the bot will use the `username` and `password` to log in and attempt auto unfreezing.
+> if `web_username` and `web_password` are not defined, the bot will default to using `username` and `password` to log in and attempt auto unfreezing.
 
 ### server
 What server to connect to  
@@ -44,7 +44,7 @@ Additional feature flags that must be enabled or disabled here.
  - `force_large_messages_from_slaves`: messages that must be sent as multiple pages will be sent from slave bots to avoid being throttled by chat server
  - `ignore_failed_bots_on_login`: continue with login even if some of the bots fail, as long as the first bot in the config logs in successfully
  - `auto_unfreeze_accounts`: attempt to auto unfreeze accounts
-> If a bot is on a child account, ensure `web_username` and `web_password` are defined for the parent account.  
+> If a bot is on a child account, ensure `web_username` and `web_password` are defined.  
 > If a different password is used for the game than the account page, ensure at least `web_password` is defined.  
 
 
