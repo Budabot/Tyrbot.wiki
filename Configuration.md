@@ -44,9 +44,9 @@ Additional feature flags that must be enabled or disabled here.
  - `force_large_messages_from_slaves`: messages that must be sent as multiple pages will be sent from slave bots to avoid being throttled by chat server
  - `ignore_failed_bots_on_login`: continue with login even if some of the bots fail, as long as the first bot in the config logs in successfully
  - `auto_unfreeze_accounts`: attempt to auto unfreeze accounts
-> If a bot is on a child account, ensure `web_username` and `web_password` are defined.  
+> If a bot is on a child/sub account, ensure `web_username` and `web_password` of the parent account are defined.  
 > If a different password is used for the game than the account page, ensure at least `web_password` is defined.  
-
+> If the same username and password is used for both the web and game, only `username` and `password` are required
 
 ***
 # default Config_template.py
