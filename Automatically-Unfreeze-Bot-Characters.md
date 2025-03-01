@@ -35,6 +35,6 @@ If your bot account is on a linked account, you can set the `web_username` field
 }
 ```
 
-You can use the `web_username` and `web_password` fields together if needed.
+You can also use the `web_username` and `web_password` fields together if needed.
 
 Note that you will need to add these fields to each bot in the config that they apply to.  Using the `web_username` and `web_password` fields require version 1.3-28-g24de71ee or later.
