@@ -10,12 +10,12 @@ who is the superadmin of the bot
 ### database
 what database should the bot use and how should it connect
 
- - type: the type of database the bot will use
- - username: username to log in to the database when using mysql
- - password: password to log in to the database when using mysql
- - host: server address to connect to the database when using mysql
- - port: port to connect to the database when using mysql
- - name: name of the database when using mysql/database file when using sqlite
+ - `type`: the type of database the bot will use
+ - `username`: username to log in to the database when using mysql
+ - `password`: password to log in to the database when using mysql
+ - `host`: server address to connect to the database when using mysql
+ - `port`: port to connect to the database when using mysql
+ - `name`: name of the database when using mysql/database file when using sqlite
 
 ### bots
 What characters should the bot log in  
